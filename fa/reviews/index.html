@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://hooks.airtable.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>نظرات | Canny Chats</title>
 <meta name="description" content="نظر کسانی که در برنامه‌های Canny Chats شرکت کرده‌اند.">
 <link rel="canonical" href="https://cannychats.com/fa/reviews/">
@@ -29,8 +31,8 @@
 <form class="form" id="review-form" method="post" action="#" data-endpoint="https://hooks.airtable.com/workflows/v1/genericWebhook/appvJFuc6xuvIv1qm/wfluYwrwaEKcm8Cgz/wtrvRqrPlqGhxiLeZ" data-success="review-success" data-i18n="i18n-review" novalidate>
 <div class="err-summary" tabindex="-1" hidden><p>لطفاً این بخش‌ها را اصلاح کنید:</p><ul></ul></div>
 <p class="hint">بخش‌های ستاره‌دار (*) لازم هستند.</p>
-<div class="field" data-field="review" data-required="true"><label for="r-text">نظر تو <span class="req" aria-hidden="true">*</span></label><textarea id="r-text" name="review" rows="5" required></textarea><p class="err" hidden></p></div>
-<div class="field" data-field="name"><label for="r-name">نام تو یا نام پیجت <span class="opt">(اختیاری)</span></label><input id="r-name" name="name" type="text" autocomplete="name"></div>
+<div class="field" data-field="review" data-required="true"><label for="r-text">نظر تو <span class="req" aria-hidden="true">*</span></label><textarea id="r-text" name="review" rows="5" maxlength="2000" required></textarea><p class="err" hidden></p></div>
+<div class="field" data-field="name"><label for="r-name">نام تو یا نام پیجت <span class="opt">(اختیاری)</span></label><input id="r-name" name="name" type="text" maxlength="100" autocomplete="name"></div>
 <fieldset class="field" data-field="program" data-required="true"><legend>در کدام برنامه شرکت کردی؟ <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="program" value="چالش ۳۰ روزه" required><span>چالش ۳۰ روزه</span></label><label class="choice"><input type="radio" name="program" value="دورهٔ شبکه‌های اجتماعی"><span>دورهٔ شبکه‌های اجتماعی</span></label><label class="choice"><input type="radio" name="program" value="منتورینگ فردی"><span>منتورینگ فردی</span></label><label class="choice"><input type="radio" name="program" value="کارگاه یا لایو"><span>کارگاه یا لایو</span></label></div><p class="err" hidden></p></fieldset>
 <div class="hp" aria-hidden="true"><label for="r-company">Company</label><input id="r-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
 <input type="hidden" name="language" value="fa">
@@ -52,6 +54,6 @@
 </div>
 <div class="foot-bottom"><span>© ۲۰۲۶ Canny Chats</span><span>نتیجه‌ها به تلاش هر فرد بستگی دارد.</span></div>
 </div></footer>
-<script src="/assets/js/site.js?v=2" defer></script>
+<script src="/assets/js/site.js?v=3" defer></script>
 </body>
 </html>

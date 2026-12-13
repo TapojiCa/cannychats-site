@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://hooks.airtable.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Reviews | Canny Chats</title>
 <meta name="description" content="What people who joined Canny Chats programs say about them.">
 <link rel="canonical" href="https://cannychats.com/en/reviews/">
@@ -29,8 +31,8 @@
 <form class="form" id="review-form" method="post" action="#" data-endpoint="https://hooks.airtable.com/workflows/v1/genericWebhook/appvJFuc6xuvIv1qm/wfluYwrwaEKcm8Cgz/wtrvRqrPlqGhxiLeZ" data-success="review-success" data-i18n="i18n-review" novalidate>
 <div class="err-summary" tabindex="-1" hidden><p>Please correct these fields:</p><ul></ul></div>
 <p class="hint">Fields marked * are required.</p>
-<div class="field" data-field="review" data-required="true"><label for="r-text">Your review <span class="req" aria-hidden="true">*</span></label><textarea id="r-text" name="review" rows="5" required></textarea><p class="err" hidden></p></div>
-<div class="field" data-field="name"><label for="r-name">Your name or your page&#x27;s name <span class="opt">(optional)</span></label><input id="r-name" name="name" type="text" autocomplete="name"></div>
+<div class="field" data-field="review" data-required="true"><label for="r-text">Your review <span class="req" aria-hidden="true">*</span></label><textarea id="r-text" name="review" rows="5" maxlength="2000" required></textarea><p class="err" hidden></p></div>
+<div class="field" data-field="name"><label for="r-name">Your name or your page&#x27;s name <span class="opt">(optional)</span></label><input id="r-name" name="name" type="text" maxlength="100" autocomplete="name"></div>
 <fieldset class="field" data-field="program" data-required="true"><legend>Which program did you join? <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="program" value="30-day challenge" required><span>30-day challenge</span></label><label class="choice"><input type="radio" name="program" value="Social media course"><span>Social media course</span></label><label class="choice"><input type="radio" name="program" value="1:1 mentoring"><span>1:1 mentoring</span></label><label class="choice"><input type="radio" name="program" value="Workshop or live session"><span>Workshop or live session</span></label></div><p class="err" hidden></p></fieldset>
 <div class="hp" aria-hidden="true"><label for="r-company">Company</label><input id="r-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
 <input type="hidden" name="language" value="en">
@@ -52,6 +54,6 @@
 </div>
 <div class="foot-bottom"><span>© 2026 Canny Chats</span><span>Results depend on each person&#x27;s own effort.</span></div>
 </div></footer>
-<script src="/assets/js/site.js?v=2" defer></script>
+<script src="/assets/js/site.js?v=3" defer></script>
 </body>
 </html>

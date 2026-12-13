@@ -1,5 +1,8 @@
 /* Canny Chats: mobile menu + forms. The pages work without this file. */
 (() => {
+  const loadedAt = Date.now();
+  // Refuse to run inside someone else's frame (clickjacking).
+  if (window.top !== window.self) { try { window.top.location = window.self.location.href; } catch (_) { document.documentElement.hidden = true; } }
   const btn = document.querySelector('.menu-btn');
   const menu = document.getElementById('site-menu');
   if (btn && menu) {
@@ -51,17 +54,27 @@
         if (msg) {
           const target = f.querySelector('input, textarea');
           const label = (f.querySelector('legend, label')?.textContent || '').replace('*', '').trim();
-          problems.push(`<li><a href="#${target.id}">${label.replace(/[<>&]/g, '')}</a></li>`);
+          problems.push({ id: target.id, label });
         }
       });
       if (problems.length) {
-        summary.querySelector('ul').innerHTML = problems.join('');
+        const list = summary.querySelector('ul');
+        list.replaceChildren(...problems.map(p => {
+          const li = document.createElement('li'), a = document.createElement('a');
+          a.href = '#' + p.id; a.textContent = p.label; li.append(a); return li;
+        }));
         summary.hidden = false;
         summary.focus();
         return;
       }
       summary.hidden = true;
       if (form.company && form.company.value) return; // spam trap
+      // Bots fill and send forms within seconds of loading; people don't.
+      if (Date.now() - loadedAt < 4000) { result.textContent = T.failed; return; }
+      // One submission per minute from the same browser.
+      let last = 0;
+      try { last = Number(localStorage.getItem('cc-last-post') || 0); } catch (_) {}
+      if (Date.now() - last < 60000) { result.textContent = T.failed; return; }
 
       submit.disabled = true;
       const label = submit.textContent;
@@ -72,6 +85,7 @@
         for (const [k, v] of new FormData(form)) if (k !== 'company') data.append(k, v);
         data.append('page', location.href);
         await fetch(form.dataset.endpoint, { method: 'POST', mode: 'no-cors', body: data });
+        try { localStorage.setItem('cc-last-post', String(Date.now())); } catch (_) {}
         form.hidden = true;
         success.hidden = false;
         success.focus();
