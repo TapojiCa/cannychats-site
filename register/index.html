@@ -48,14 +48,15 @@
   <div class="wrap narrow">
     <p class="eyebrow">تۆمارکردن</p>
     <h1>فۆرمی تۆمارکردن</h1>
-    <p class="lead">بەڕێز، بۆ کۆرسی سۆشیال میدیا و مارکێتینگی دیجیتاڵ ئەم فۆرمە پڕ بکەرەوە.</p>
-    <p class="status status-unset"><span class="dot" aria-hidden="true"></span><span class="sr">دۆخی تۆمارکردن: </span><span class="ph" title="Placeholder">دۆخی تۆمارکردن هێشتا دیاری نەکراوە</span></p>
+    <p class="lead">کۆرسی گەشەپێدانی سۆشیاڵ میدیا و مارکێتینگی دیجیتاڵ. ئەگەر پەیجی کارت هەیە یان دەتەوێت دەست پێ بکەیت، و دەتەوێت خەڵکی زیاتر بیبینن و لێت بکڕن، ئەم کۆرسە بۆ تۆیە.</p>
+    <p class="lead"><strong>دەستپێک: ٣ی کانوونی دووەم · ٤ هەفتە (٢٨ ڕۆژ) · ئۆنلاین · بە کوردی · نرخ: ١٤٩٬٠٠٠ دینار</strong></p>
+    <p class="status"><span class="dot" aria-hidden="true"></span><span class="sr">دۆخی تۆمارکردن: </span>تۆمارکردن کراوەیە · تەنها ٢٠ شوێن</p>
   </div>
 </section>
 <section class="band band-sand">
   <div class="wrap register-grid">
     <div class="form-card">
-      <div class="notice" role="note"><strong>!</strong><p>تێبینی: ئەم فۆرمە هێشتا بە هیچ سیستەمێکی وەرگرتن نەبەستراوەتەوە، بۆیە هیچ زانیارییەک نانێردرێت.</p></div>
+      <div class="notice" role="note"><strong>!</strong><p>شوێنەکان تەنها ٢٠ن. کانی خۆی سەیری پەیجی هەموو تۆمارکراوان دەکات و ٢٠ کەس هەڵدەبژێرێت. ئەوانەی هەڵدەبژێردرێن پەیوەندییان پێوە دەکرێت.</p></div>
       <form id="reg-form" class="reg-form" method="post" action="#" data-endpoint="https://hooks.airtable.com/workflows/v1/genericWebhook/appvJFuc6xuvIv1qm/wflMaJPvn9ELxqQUS/wtr7HSHPDTUhT5cgp" novalidate>
         <div class="err-summary" id="err-summary" tabindex="-1" hidden><p>تکایە ئەم خانانە چاک بکەرەوە:</p><ul></ul></div>
         <p class="hint">خانەکانی نیشانەی * پێویستن.</p>
@@ -79,6 +80,17 @@
           <label for="f-city">شار <span class="opt">(ئارەزوومەندانە)</span></label>
           <input id="f-city" name="city" type="text" autocomplete="address-level2">
         </div>
+        <div class="field" data-field="social" data-required="true">
+          <label for="f-social">لینک یان ناوی پەیجی کارەکەت (ئینستاگرام، تیکتۆک یان فەیسبووک) <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-social" name="social" type="text" dir="ltr" inputmode="url" autocomplete="url" required aria-describedby="hint-social err-social">
+          <p class="hint" id="hint-social">بۆ نموونە: instagram.com/pagekat یان @pagekat · ئەگەر هێشتا پەیجت نییە بنووسە «نییە».</p>
+          <p class="err" id="err-social" hidden></p>
+        </div>
+        <div class="field" data-field="business" data-required="true">
+          <label for="f-business">کارەکەت چییە یان چی دەفرۆشیت؟ <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="f-business" name="business" rows="3" required aria-describedby="err-business"></textarea>
+          <p class="err" id="err-business" hidden></p>
+        </div>
         <fieldset class="field" data-field="situation">
   <legend>ئێستا کامیان باسی تۆ دەکات؟ <span class="opt">(ئارەزوومەندانە)</span></legend>
   <div class="choices"><label class="choice"><input type="radio" name="situation" value="خوێندکارم"><span>خوێندکارم</span></label><label class="choice"><input type="radio" name="situation" value="کار دەکەم"><span>کار دەکەم</span></label><label class="choice"><input type="radio" name="situation" value="پرۆژە یان بزنسی خۆم هەیە"><span>پرۆژە یان بزنسی خۆم هەیە</span></label><label class="choice"><input type="radio" name="situation" value="شتێکی تر"><span>شتێکی تر</span></label></div>
@@ -94,7 +106,7 @@
           <textarea id="f-goal" name="goal" rows="4"></textarea>
         </div>
         <div class="hp" aria-hidden="true"><label for="f-company">Company</label><input id="f-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
-        <input type="hidden" name="course" value="کۆرسی سۆشیال میدیا و مارکێتینگی دیجیتاڵ">
+        <input type="hidden" name="course" value="گەشەپێدانی سۆشیاڵ میدیا و مارکێتینگی دیجیتاڵ · ٣ی کانوونی دووەم">
         <input type="hidden" name="language" value="ckb">
         <div class="field" data-field="consent" data-required="true" data-type="consent">
           <label class="choice consent"><input id="f-consent" name="consent" type="checkbox" value="yes" required aria-describedby="err-consent"><span>ڕازیم کە <bdi>Canny Chats</bdi> ئەم زانیاریانە تەنها بۆ تۆمارکردن و پەیوەندیکردن سەبارەت بەم کۆرسە بەکاربهێنێت. <span class="req" aria-hidden="true">*</span></span></label>
@@ -104,13 +116,13 @@
         <div class="form-result" id="form-result" role="status" aria-live="polite"></div>
       </form>
       <div class="success" id="form-success" tabindex="-1" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><h2>سوپاس! داواکارییەکەت گەیشت.</h2><p>بەم زووانە پەیوەندیت پێوە دەکرێت. هەنگاوەکانی داهاتوو لە خوارەوە ببینە.</p>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><h2>سوپاس! تۆمارکردنەکەت گەیشت.</h2><p>کانی سەیری پەیجەکەت دەکات. ئەگەر هەڵبژێردرایت، پەیوەندیت پێوە دەکرێت و زانیاری پارەدانت پێ دەدرێت.</p>
       </div>
     </div>
     <aside class="after">
       <h2>دوای ناردن</h2>
-      <ol class="steps compact"><li><h3>پەیوەندیت پێوە دەکرێت</h3><p>لە ماوەی <span class="ph" title="Placeholder">ماوە، بۆ نموونە دوو ڕۆژی کار</span> بە ڕێگای <span class="ph" title="Placeholder">واتسئەپ، تەلەفۆن یان ئیمەیڵ</span> پەیوەندیت پێوە دەکرێت بۆ پشتڕاستکردنەوە و وەڵامدانەوەی پرسیارەکانت.</p></li><li><h3>پارەدان</h3><p><span class="ph" title="Placeholder">شێوازی پارەدان لێرە ڕوون بکەرەوە، بۆ نموونە پارەدان بە دیناری عێراقی لە ڕێگای <bdi>FIB</bdi>، <bdi>FastPay</bdi> یان <bdi>ZainCash</bdi></span></p></li><li><h3>شوێنەکەت جێگیر دەبێت</h3><p>دوای پشتڕاستکردنەوە، زانیاری دەستپێکردنی کۆرسەکەت بۆ دەنێردرێت.</p></li></ol>
-      <p class="privacy">زانیارییەکانت تەنها بۆ تۆمارکردن و پەیوەندیکردن سەبارەت بەم کۆرسە بەکاردێن.</p>
+      <ol class="steps compact"><li><h3>پەیجەکەت هەڵدەسەنگێنرێت</h3><p>کانی خۆی سەیری پەیجی هەموو تۆمارکراوان دەکات.</p></li><li><h3>٢٠ کەس هەڵدەبژێردرێن</h3><p>ئەوانەی هەڵدەبژێردرێن، پەیوەندییان پێوە دەکرێت و زانیاری پارەدانیان بە تایبەتی بۆ دەنێردرێت.</p></li><li><h3>پارەدان پێشوەختە</h3><p>١٤٩٬٠٠٠ دینار، پێش دەستپێکی کۆرس، لە ڕێگای <bdi>FIB</bdi>، <bdi>FastPay</bdi>، <bdi>ZainCash</bdi>، گواستنەوەی بانکی یان کارت، یان <bdi>PayPal</bdi>.</p></li><li><h3>دەستپێک: ٣ی کانوونی دووەم</h3><p>دوای پارەدان، شوێنەکەت جێگیر دەبێت و زانیاری دەستپێکت بۆ دەنێردرێت.</p></li></ol>
+      <p class="privacy">زانیارییەکانت تەنها بۆ تۆمارکردن و پەیوەندیکردن سەبارەت بەم کۆرسە بەکاردێن. پرسیار: <a href="mailto:iam@cannydelze.com">iam@cannydelze.com</a></p>
     </aside>
   </div>
 </section>
@@ -122,11 +134,11 @@
       <img src="../assets/brand/canny-chats-logo.svg" alt="Canny Chats" width="190" height="44">
       <p class="foot-name">کانی چاتس</p>
       <p class="foot-tag">داهێنان بۆ هەمووانە. <span>مەشقی پێ بکە.</span></p>
-      <p class="foot-about">داهێنان، کارئافرێنی و سەربەخۆیی دارایی بۆ گەنجانی هەرێمی کوردستان، بە کوردییەکی سادە.</p>
+      <p class="foot-about">داهێنان، کارسازی و سەربەخۆیی دارایی بۆ گەنجانی هەرێمی کوردستان، بە کوردییەکی سادە.</p>
       <p class="foot-hash">#کانی_چاتس</p>
     </div>
     <nav aria-label="پەڕەکان"><ul class="foot-links"><li><a href="../index.html">سەرەتا</a></li><li><a href="../about/index.html">دەربارەی کانی</a></li><li><a href="../programs/index.html">بەرنامەکان</a></li><li><a href="../courses/index.html">کۆرسەکان</a></li><li><a href="../register/index.html">تۆمارکردن</a></li></ul></nav>
-    <ul class="foot-social"><li><a href="https://www.instagram.com/cannychats/" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg><span dir="ltr">@cannychats</span></a></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg><span class="ph">YouTube URL</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><span class="ph">contact email</span></li></ul>
+    <ul class="foot-social"><li><a href="https://www.instagram.com/cannychats/" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg><span dir="ltr">@cannychats</span></a></li><li><a href="mailto:iam@cannydelze.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg><span dir="ltr">iam@cannydelze.com</span></a></li></ul>
   </div>
   <div class="wrap foot-base"><p>© ٢٠٢٦ Canny Chats. هەموو مافەکان پارێزراون.</p></div>
 </footer>
