@@ -112,8 +112,11 @@
       const label = submit.firstChild.textContent;
       submit.firstChild.textContent = T.sending;
       try {
-        const res = await fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-        if (!res.ok) throw new Error(res.status);
+        // Sent as a plain form post: the Airtable webhook accepts it without a CORS preflight.
+        const data = new URLSearchParams();
+        for (const [k, v] of new FormData(form)) if (k !== 'company') data.append(k, v);
+        data.append('page', location.href);
+        await fetch(endpoint, { method: 'POST', mode: 'no-cors', body: data });
         form.hidden = true;
         const ok = document.getElementById('form-success');
         ok.hidden = false;
