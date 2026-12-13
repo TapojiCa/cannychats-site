@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 116" width="100" height="116" role="img" aria-label="Canny Chats">
+  <title>Canny Chats</title>
+  <path d="M26.00,0.00 L74.00,0.00 A26.00,26.00 0 0 1 100.00,26.00 L100.00,74.00 Q100.00,100.00 78.00,100.00 L98.00,100.00 L100.00,116.00 L70.00,100.00 L26.00,100.00 A26.00,26.00 0 0 1 0.00,74.00 L0.00,26.00 A26.00,26.00 0 0 1 26.00,0.00 Z" fill="#66223A"/>
+  <path d="M23.00,70.00 A27.00,27.00 0 0 1 77.00,70.00 Z" fill="#D8B46A"/>
+  <line x1="16.00" y1="70.00" x2="84.00" y2="70.00" stroke="#FFF4EA" stroke-width="7.00" stroke-linecap="round"/>
+</svg>
