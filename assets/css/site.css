@@ -244,3 +244,15 @@ input:focus,textarea:focus{outline:none;border-color:var(--velvet);box-shadow:0 
 .check input{width:20px;height:20px}
 .field textarea{width:100%;box-sizing:border-box}
 .small{font-size:.85rem}
+.photos-box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:6px 0 14px}
+.photos-box legend{font-weight:700;padding:0 6px}
+.photos-box input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+.photos-box label.btn{display:inline-flex;cursor:pointer}
+.photos-box input[type=file]:focus-visible + *,.photos-box label.btn:focus-within{outline:3px solid var(--sun)}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:10px}
+.photo-grid figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.photo-grid img{display:block;width:100%;height:auto}
+.photo-grid figcaption{padding:8px 10px;font-size:.9rem;color:var(--muted)}
+.photo-grid .linkish{padding:4px 10px;min-height:36px}
+.lesson .photo-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.lesson h3{margin:18px 0 6px}
