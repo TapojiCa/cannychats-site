@@ -175,7 +175,7 @@ details p{margin-top:10px;color:var(--muted)}
 .field label,.field legend{font-weight:700;padding:0}
 .req{color:var(--wine)}
 .opt,.hint{font-weight:400;color:var(--muted);font-size:.92rem}
-input[type=text],input[type=tel],input[type=email],textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:50px}
+input[type=text],input[type=tel],input[type=email],input[type=password],input[type=url],input[type=number],input[type=datetime-local],textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:50px}
 textarea{min-height:120px;resize:vertical}
 input:focus,textarea:focus{outline:none;border-color:var(--velvet);box-shadow:0 0 0 3px rgba(102,34,58,.15)}
 .choices{display:flex;flex-wrap:wrap;gap:10px}
