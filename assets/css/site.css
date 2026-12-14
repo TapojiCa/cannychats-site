@@ -36,7 +36,7 @@ p{margin:0;max-width:62ch}
 .bar{display:flex;align-items:center;gap:20px;min-height:68px}
 .brand img{height:34px;width:auto}
 .nav{display:flex;gap:4px;margin:0;padding:0;list-style:none;margin-inline-start:auto}
-.nav a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:.98rem}
+.nav a{display:block;white-space:nowrap;padding:8px 10px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:.98rem}
 .nav a:hover{background:var(--blush)}
 .nav a[aria-current=page]{color:var(--velvet);font-weight:700}
 .langs{display:flex;gap:2px;margin:0;padding:3px;list-style:none;border:1px solid var(--line);border-radius:999px;font-size:.88rem}
@@ -45,7 +45,7 @@ p{margin:0;max-width:62ch}
 .menu-btn{display:none;margin-inline-start:auto;background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 16px;font:inherit;color:var(--ink);gap:8px;align-items:center}
 .menu-btn svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none}
 .menu{display:contents}
-@media (max-width:900px){
+@media (max-width:1100px){
   .menu-btn{display:inline-flex}
   .menu{display:none;position:absolute;inset-inline:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);padding:12px var(--gut) 20px;flex-direction:column;gap:14px}
   .menu.open{display:flex}
