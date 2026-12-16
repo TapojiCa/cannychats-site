@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Canny Chats",
+  "short_name": "Canny Chats",
+  "description": "کانی، ڕاهێنەری داهێنان و نوێگەری: لە بیرۆکەوە بۆ بازاڕ. کۆرس، وانەکان و وێبینارەکان.",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2A0C17",
+  "theme_color": "#2A0C17",
+  "categories": ["education", "business"],
+  "icons": [
+    {"src": "/assets/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "وانەکان", "short_name": "وانەکان", "url": "/learn/", "icons": [{"src": "/assets/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "تۆمارکردن بۆ کۆرس", "short_name": "تۆمارکردن", "url": "/apply/", "icons": [{"src": "/assets/app/icon-192.png", "sizes": "192x192"}]},
+    {"name": "وێبینارەکان", "short_name": "وێبینارەکان", "url": "/webinars/", "icons": [{"src": "/assets/app/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

@@ -98,3 +98,29 @@
     });
   });
 })();
+
+/* App: offline support and install button. */
+(() => {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => { navigator.serviceWorker.register('/sw.js').catch(() => {}); });
+  }
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  if (standalone) document.documentElement.classList.add('is-app');
+  const installBtns = document.querySelectorAll('[data-install]');
+  document.querySelectorAll('[data-installed]').forEach(el => { el.hidden = !standalone; });
+  let deferred = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); deferred = e;
+    if (!standalone) installBtns.forEach(b => { b.hidden = false; });
+  });
+  installBtns.forEach(b => b.addEventListener('click', async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    try { await deferred.userChoice; } catch (_) {}
+    deferred = null; installBtns.forEach(x => { x.hidden = true; });
+  }));
+  window.addEventListener('appinstalled', () => {
+    installBtns.forEach(x => { x.hidden = true; });
+    document.querySelectorAll('[data-installed]').forEach(el => { el.hidden = false; });
+  });
+})();
