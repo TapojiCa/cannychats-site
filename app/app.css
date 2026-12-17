@@ -132,3 +132,5 @@ button{font:inherit;color:inherit}
 .card.install strong{color:var(--deep);font-size:16px}
 .steps{margin:0;list-style:arabic-indic;padding-inline-start:1.3em;display:flex;flex-direction:column;gap:4px;font-size:15px}
 .card.install .linkish{align-self:flex-start;padding:6px 0}
+
+.brand-stack{display:flex;flex-direction:column;gap:4px}.academy{font-size:13px;font-weight:700;color:var(--gold)}
