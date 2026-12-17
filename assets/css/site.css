@@ -341,3 +341,25 @@ input:focus,textarea:focus{outline:none;border-color:var(--velvet);box-shadow:0 
 [dir=rtl] .brand{align-items:flex-end}
 [dir=rtl] .brand-sub{padding-inline-start:0;padding-inline-end:0}
 @media (max-width:420px){.brand img{height:28px}.brand-sub{font-size:.7rem;padding-inline-start:36px}}
+/* Course weeks, goals and task hand-in */
+.week-group{margin-top:28px}
+.week-h{font-size:1.25rem;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--sun);color:var(--velvet)}
+.kind{margin:0;font-size:.85rem;font-weight:700;color:var(--gold-text);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.badge.ok{background:#E6F2E8;color:#245C2E;border-color:#BFDCC4}
+.lesson-card.handed{border-color:#BFDCC4}
+.progress-line{margin:6px 0 10px}
+.progress-line p{margin:0 0 6px;font-weight:700;color:var(--velvet)}
+.progress-line .pbar{height:10px;border-radius:99px;background:var(--blush);overflow:hidden}
+.progress-line .pbar span{display:block;height:100%;background:linear-gradient(90deg,var(--velvet),var(--sun));border-radius:99px}
+.goal{border-inline-start:4px solid var(--sun);background:#FFF8EC;border-radius:14px;padding:14px 18px;margin:18px 0}
+.goal h2{font-size:1rem;margin:0 0 4px;color:var(--gold-text)}
+.goal p{margin:0}
+.track{margin-top:12px;font-size:.95rem}
+.task-box .feedback{margin-top:16px;border:1.5px solid var(--velvet);border-radius:16px;padding:14px 16px;background:#fff}
+.task-box .feedback h3{margin:0 0 6px;font-size:1rem;color:var(--velvet)}
+.task-group{margin:22px 0}
+.task-card{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0;background:#fff}
+.task-card.done{border-color:#BFDCC4}
+.task-text{white-space:pre-wrap}
+.hw-list{margin:0;padding-inline-start:1.4em;display:grid;gap:8px}
+.hw-list li::marker{color:var(--sun);font-weight:800}

@@ -134,3 +134,10 @@ button{font:inherit;color:inherit}
 .card.install .linkish{align-self:flex-start;padding:6px 0}
 
 .brand-stack{display:flex;flex-direction:column;gap:4px}.academy{font-size:13px;font-weight:700;color:var(--gold)}
+.week{margin-top:14px}.week-h{margin:6px 4px 8px;font-size:15px;color:var(--velvet);border-bottom:2px solid var(--gold);padding-bottom:6px}
+.kindline{margin:0 0 4px;color:var(--goldtext);font-weight:700}
+.card.goal{border-inline-start:4px solid var(--gold);background:#FFF8EC}.card.goal h3{margin:0 0 4px;font-size:15px;color:var(--goldtext)}.card.goal p{margin:0}
+.handin{display:flex;flex-direction:column;gap:10px}.handin h3{margin:0}
+.handin textarea,.handin input{width:100%;min-height:48px;border:1.5px solid #e0cfc6;border-radius:12px;padding:10px 12px;font:inherit;background:#fff;color:var(--ink)}
+.handin textarea:focus,.handin input:focus{border-color:var(--wine);outline:none;box-shadow:0 0 0 3px rgba(132,48,74,.15)}
+.handin .feedback{border:1.5px solid var(--velvet);border-radius:14px;padding:12px 14px;background:#fff}.handin .feedback h4{margin:0 0 4px;color:var(--velvet)}
