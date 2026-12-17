@@ -308,3 +308,5 @@ input:focus,textarea:focus{outline:none;border-color:var(--velvet);box-shadow:0 
 .review figcaption{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:14px}
 .review figcaption strong{color:var(--velvet)}
 .review figcaption span{font-size:.92rem;color:var(--gold-text);font-weight:700}
+.review .tr-note{font-style:normal;font-size:.82rem;color:#8a7a74;margin-top:4px}
+.review[dir=ltr]::before{content:"\201C"}
