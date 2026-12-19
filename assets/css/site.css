@@ -646,3 +646,7 @@ html[lang=ckb] .foot h2,html[lang=fa] .foot h2{font-family:var(--display);letter
 #main .ct-list .ct-name a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--sun)}
 @media (max-width:600px){.cv-facts{grid-template-columns:1fr}.cv-facts div:nth-child(odd):not(.cv-wide){border-inline-end:0}.cv-btns .btn{flex:1;text-align:center}}
 .cv{padding-top:28px}
+/* certificates in Persian and English */
+html[lang=fa] #main .ct-list .ct::before{content:counter(ct,persian)}
+html[lang=en] #main .ct-list .ct::before{content:counter(ct)}
+html[dir=ltr] .cv-id{text-align:left}

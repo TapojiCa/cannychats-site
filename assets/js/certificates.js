@@ -12,8 +12,15 @@
   var empty = document.getElementById('ct-empty');
   var head = document.querySelector('.ct-head');
   var ku = '٠١٢٣٤٥٦٧٨٩';
+  var LG = document.documentElement.lang;
+  var T = {
+    ckb: { d: ku, f: function (n) { return '(' + toKu(n) + ' فلتەر دانراوە)'; }, nf: '(هیچ فلتەرێک دانەنراوە)', r: function (n) { return toKu(n) + ' بڕوانامە دۆزرایەوە'; } },
+    fa: { d: '۰۱۲۳۴۵۶۷۸۹', f: function (n) { return '(' + toKu(n) + ' فیلتر)'; }, nf: '(بدون فیلتر)', r: function (n) { return toKu(n) + ' گواهی پیدا شد'; } },
+    en: { d: '0123456789', f: function (n) { return '(' + n + (n == 1 ? ' filter)' : ' filters)'); }, nf: '(no filters)', r: function (n) { return n + (n == 1 ? ' certificate found' : ' certificates found'); } }
+  }[LG] || null;
+  if (!T) T = { d: ku, f: function (n) { return '(' + toKu(n) + ' فلتەر دانراوە)'; }, nf: '(هیچ فلتەرێک دانەنراوە)', r: function (n) { return toKu(n) + ' بڕوانامە دۆزرایەوە'; } };
 
-  function toKu(n) { return String(n).replace(/\d/g, function (d) { return ku[d]; }); }
+  function toKu(n) { var t = (T && T.d) || ku; return String(n).replace(/\d/g, function (d) { return t[d]; }); }
 
   // Make Kurdish/Arabic spelling variants and Latin case match each other.
   function norm(s) {
@@ -48,8 +55,8 @@
       if (ok) n++;
     });
     var nf = (c ? 1 : 0) + (l ? 1 : 0) + (y ? 1 : 0);
-    fcount.textContent = nf ? '(' + toKu(nf) + ' فلتەر دانراوە)' : '(هیچ فلتەرێک دانەنراوە)';
-    found.textContent = toKu(n) + ' بڕوانامە دۆزرایەوە';
+    fcount.textContent = nf ? T.f(nf) : T.nf;
+    found.textContent = T.r(n);
     empty.hidden = n !== 0;
     list.hidden = n === 0;
     if (head) head.hidden = n === 0;
