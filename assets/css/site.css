@@ -523,3 +523,31 @@ html[lang=ckb] .foot h2,html[lang=fa] .foot h2{font-family:var(--display);letter
 .ct-list .ct-line{color:var(--muted)}
 .ct-list .ct-meta{color:var(--muted)}
 .ct-list .ct:target{box-shadow:0 0 0 3px var(--seal),0 14px 40px rgba(98,33,53,.18)}
+/* certificates: compact register (2026-12-19b) */
+#main .ct-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:0 0 22px;background:var(--card);border:1px solid var(--gold-line);border-radius:6px}
+#main .ct-stats .ct-stat{border:0;border-inline-start:1px solid var(--line);border-radius:0;background:none;padding:12px 8px;font-size:.92rem;line-height:1.5}
+#main .ct-stats .ct-stat:first-child{border-inline-start:0}
+#main .ct-stats .ct-stat b{font-size:1.6rem;line-height:1.3}
+#main .ct-list{display:block;background:var(--card);border:1px solid var(--gold-line);border-radius:6px;box-shadow:inset 0 0 0 5px var(--card),inset 0 0 0 6px var(--line);padding:10px 0}
+#main .ct-list .ct{display:grid;grid-template-columns:minmax(0,1fr) auto 9.5em;grid-template-areas:"name lv id" "lat lv id" "line line line" "meta meta meta" "ok ok ok";align-items:center;column-gap:16px;padding:11px clamp(16px,3vw,28px);margin:0 6px;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;background:transparent}
+#main .ct-list .ct:last-child{border-bottom:0}
+#main .ct-list .ct-top{display:contents}
+#main .ct-list .ct-name{grid-area:name;margin:0;font-size:1.18rem;line-height:1.5}
+#main .ct-list .ct-lat{grid-area:lat;margin:0;font-size:.9rem}
+#main .ct-list .ct-lv{grid-area:lv;justify-self:end;border:1px solid var(--sun);border-radius:999px;padding:1px 12px;font-size:.85rem;font-weight:600;white-space:nowrap}
+#main .ct-list .ct-B .ct-lv{border-color:var(--velvet)}
+#main .ct-list .ct-A .ct-lv{background:#F7EED8}
+#main .ct-list .ct-id{grid-area:id;justify-self:end;border:0;padding:0;font:600 .9rem var(--label);letter-spacing:.06em;color:var(--gold-text)}
+#main .ct-list .ct-line{grid-area:line;display:none;margin:8px 0 0}
+#main .ct-list .ct-meta{grid-area:meta;display:none;margin:4px 0 0}
+#main .ct-list .ct-ok{grid-area:ok}
+#main .ct-list .ct:target{background:#FBF3DF;box-shadow:inset 0 0 0 2px var(--seal);border-radius:4px}
+#main .ct-list .ct:target .ct-line,#main .ct-list .ct:target .ct-meta{display:block}
+#main .ct-list .ct:has(.ct-priv) .ct-name{font:400 .95rem var(--body);color:var(--muted)}
+#main .ct-list .ct:not(:has(.ct-priv)) + .ct:has(.ct-priv){border-top:1px solid var(--gold-line);margin-top:10px;padding-top:16px}
+@media (max-width:600px){
+  #main .ct-list .ct{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name id" "lat lv" "line line" "meta meta" "ok ok";row-gap:2px;column-gap:10px}
+  #main .ct-list .ct-lv{font-size:.78rem;padding:0 9px}
+  #main .ct-list .ct-lat{font-size:.82rem;letter-spacing:.06em}
+  #main .ct-stats .ct-stat{font-size:.82rem}
+}
