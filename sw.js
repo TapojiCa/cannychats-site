@@ -1,6 +1,6 @@
 /* Canny Chats app: offline support. Pages come from the network first; the saved copy is used only when offline.
    Only this site's own files are cached. Logins, lessons data and forms (Firebase) always go to the network. */
-const VERSION = 'cc-v3';
+const VERSION = 'cc-v4';
 const CORE = ['/', '/offline/', '/assets/css/site.css?v=15', '/assets/js/site.js?v=4',
   '/assets/fonts/vazirmatn.woff2', '/assets/brand/canny-chats-logo-light.svg', '/assets/brand/canny-chats-logo.svg',
   '/assets/app/icon-192.png', '/favicon.svg'];

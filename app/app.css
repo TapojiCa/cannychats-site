@@ -141,3 +141,31 @@ button{font:inherit;color:inherit}
 .handin textarea,.handin input{width:100%;min-height:48px;border:1.5px solid #e0cfc6;border-radius:12px;padding:10px 12px;font:inherit;background:#fff;color:var(--ink)}
 .handin textarea:focus,.handin input:focus{border-color:var(--wine);outline:none;box-shadow:0 0 0 3px rgba(132,48,74,.15)}
 .handin .feedback{border:1.5px solid var(--velvet);border-radius:14px;padding:12px 14px;background:#fff}.handin .feedback h4{margin:0 0 4px;color:var(--velvet)}
+
+/* certificate theme 2026-12-19: ivory, wine, gold */
+@font-face{font-family:"Noto Sans Arabic";font-weight:400;font-display:swap;src:url("fonts/noto-sans-arabic-arabic-400-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Noto Sans Arabic";font-weight:700;font-display:swap;src:url("fonts/noto-sans-arabic-arabic-700-normal.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Noto Sans";font-weight:400;font-display:swap;src:url("fonts/noto-sans-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Noto Sans";font-weight:700;font-display:swap;src:url("fonts/noto-sans-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url("fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2")}
+:root{--ink:#280A12;--deep:#4A1626;--velvet:#622135;--wine:#641E38;--gold:#D6B268;--goldtext:#7D6024;--cream:#FBF7EE;--paper:#FBF7EE;--line:#E5D8BD;--muted:#776A62;--soft:#EADFCB;--card:#FFFDF8;--gline:#BCA37B}
+html,body{font-family:"Noto Sans Arabic","Noto Sans",system-ui,sans-serif;color:var(--ink)}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:13px;letter-spacing:4px;color:var(--gold)}
+.hero,.top{background:var(--velvet);border-bottom:1px solid var(--gold);box-shadow:0 3px 0 -1px var(--paper),0 4px 0 -1px var(--gline)}
+.hero h1{text-shadow:none}
+.boot{background:var(--velvet)}
+.card,.lrow,.tile,.feedback,.quiet{background:var(--card);border-color:var(--gline)}
+.card,.lrow{border-radius:8px;box-shadow:inset 0 0 0 4px var(--card),inset 0 0 0 5px var(--line)}
+.dark{background:var(--velvet);border-color:var(--gold)}
+.pill,.soon{background:transparent;border:1px solid var(--gold);color:var(--velvet)}
+.avatar,.big-icon{background:var(--card);border:1.5px solid var(--gold);color:var(--wine)}
+.primary,.now{background:var(--velvet)}
+.player{background:var(--velvet)}
+.tabbar{background:var(--card);border-top:1px solid var(--gline)}
+.notice{background:#F6F0E3}
+.offline-bar,.goal,.install{background:#F6F0E3}
+.seg{background:#F1E8D6}
+.on{background:var(--card)}
+.toast{background:var(--velvet)}
+.listbtn{border-bottom-color:var(--line)}
+:focus-visible{outline-color:var(--velvet)}
