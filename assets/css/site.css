@@ -551,3 +551,30 @@ html[lang=ckb] .foot h2,html[lang=fa] .foot h2{font-family:var(--display);letter
   #main .ct-list .ct-lat{font-size:.82rem;letter-spacing:.06em}
   #main .ct-stats .ct-stat{font-size:.82rem}
 }
+
+/* Certificates: official register (Dec 2026) */
+#main .ct-head{display:grid;grid-template-columns:2.2em minmax(0,1fr) 8.5em 10em;column-gap:16px;padding:10px clamp(16px,3vw,28px);margin:0 0 -1px;border:1px solid var(--gold-line);border-bottom:2px solid var(--sun);border-radius:6px 6px 0 0;background:var(--blush);font-size:.8rem;font-weight:700;color:var(--gold-text);letter-spacing:.02em}
+#main .ct-head span:last-child,#main .ct-head span:nth-child(3){text-align:end}
+#main .ct-head + .ct-list{border-radius:0 0 6px 6px;padding-top:4px;counter-reset:ct}
+#main .ct-list .ct{counter-increment:ct;grid-template-columns:2.2em minmax(0,1fr) 8.5em 10em;grid-template-areas:"no name lv id" "no lat lv id" "no line line line" "no meta meta meta" "no ok ok ok";column-gap:16px;padding:13px clamp(16px,3vw,28px)}
+#main .ct-list .ct:nth-child(even){background:rgba(246,240,227,.45)}
+#main .ct-list .ct::before{content:counter(ct,arabic-indic);grid-area:no;align-self:center;font:600 .95rem var(--body);color:var(--gold-text);opacity:.85}
+#main .ct-list .ct-name{font-size:1.08rem;line-height:1.55}
+#main .ct-list .ct-lat{font:500 .82rem var(--body);letter-spacing:.01em;color:var(--muted);text-transform:none}
+#main .ct-list .ct-lv,#main .ct-list .ct-A .ct-lv{background:none;border:0;border-radius:0;padding:0;font:600 .85rem var(--body);color:var(--ink);display:inline-flex;align-items:center;gap:7px}
+#main .ct-list .ct-lv::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--wine);flex:none}
+#main .ct-list .ct-A .ct-lv::before{background:var(--sun);box-shadow:0 0 0 2px rgba(180,150,77,.25)}
+#main .ct-list .ct-id{font:600 .82rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em;color:var(--velvet);white-space:nowrap}
+#main .ct-list .ct-id::after{content:" ✓";color:var(--sun);font-weight:700}
+#main .ct-list .ct:has(.ct-priv) .ct-name{font:italic 400 .9rem var(--body)}
+@media (max-width:600px){
+  #main .ct-head{grid-template-columns:1.8em minmax(0,1fr) auto;font-size:.74rem}
+  #main .ct-head span:nth-child(3){display:none}
+  #main .ct-list .ct{grid-template-columns:1.8em minmax(0,1fr) auto;grid-template-areas:"no name id" "no lat lv" "no line line" "no meta meta" "no ok ok";column-gap:10px;row-gap:1px;padding:11px 14px}
+  #main .ct-list .ct-name{font-size:1.02rem}
+  #main .ct-list .ct-lat{font-size:.76rem}
+  #main .ct-list .ct-lv{font-size:.76rem;justify-self:end}
+  #main .ct-list .ct-id{font-size:.74rem}
+}
+#main .ct-list .ct-lat{text-align:right}
+#main .ct-list .ct-line{font-size:.9rem;line-height:1.8}#main .ct-list .ct-meta{font-size:.78rem}#main .ct-list .ct-ok{font-size:.88rem;margin-top:8px}
