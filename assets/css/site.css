@@ -626,3 +626,23 @@ html[lang=ckb] .foot h2,html[lang=fa] .foot h2{font-family:var(--display);letter
 #main .ct-list .ct-course{text-align:right}
 @media (max-width:760px){#main .ct-fgrid button{width:100%}}
 #main .ct-filters summary::after{content:none;display:none}
+/* Single certificate page (Dec 2026) */
+.cv .wrap{max-width:980px}
+.cv-crumb{font-size:.85rem;color:var(--muted);margin-bottom:18px}.cv-crumb a{color:var(--gold-text)}
+.cv-ok{display:flex;gap:12px;align-items:center;background:#EEF6EE;border:1px solid #9CC79F;border-radius:6px;padding:12px 16px;margin-bottom:22px}
+.cv-ok svg{width:30px;height:30px;flex:none;fill:#2e7d32;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cv-ok circle{stroke:none}.cv-ok b{display:block;color:#1f5e23}.cv-ok span{font-size:.9rem;color:#3b5a3d}
+.cv-name{font-family:var(--display);font-size:clamp(1.9rem,5vw,2.6rem);margin:0;color:var(--ink);line-height:1.4}
+.cv-lat{margin:0 0 18px;color:var(--gold-text);font-size:1rem;text-align:right}
+.cv-img{display:block;border:1px solid var(--gold-line);border-radius:6px;overflow:hidden;box-shadow:0 18px 44px rgba(42,12,23,.14);background:#fff}
+.cv-img img{display:block;width:100%;height:auto}
+.cv-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0 0;background:var(--card);border:1px solid var(--gold-line);border-radius:6px}
+.cv-facts div{padding:12px 16px;border-bottom:1px solid var(--line)}.cv-facts div:nth-child(odd):not(.cv-wide){border-inline-end:1px solid var(--line)}
+.cv-facts .cv-wide{grid-column:1/-1;border-bottom:0}
+.cv-facts dt{font-size:.78rem;font-weight:700;color:var(--gold-text);margin-bottom:3px}.cv-facts dd{margin:0;color:var(--ink);font-weight:600}
+.cv-facts small{font-weight:400;color:var(--muted)}.cv-id{font-family:ui-monospace,Menlo,monospace;text-align:right}
+.cv-btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 10px}
+.cv-note{font-size:.88rem;color:var(--muted)}
+#main .ct-list .ct-name a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--sun)}
+@media (max-width:600px){.cv-facts{grid-template-columns:1fr}.cv-facts div:nth-child(odd):not(.cv-wide){border-inline-end:0}.cv-btns .btn{flex:1;text-align:center}}
+.cv{padding-top:28px}
