@@ -650,3 +650,8 @@ html[lang=ckb] .foot h2,html[lang=fa] .foot h2{font-family:var(--display);letter
 html[lang=fa] #main .ct-list .ct::before{content:counter(ct,persian)}
 html[lang=en] #main .ct-list .ct::before{content:counter(ct)}
 html[dir=ltr] .cv-id{text-align:left}
+/* apply page: requirements list */
+.req-list{list-style:arabic-indic;margin:14px 0 0;padding-inline-start:1.4em;display:grid;gap:10px;color:var(--ink)}
+.req-list li::marker{color:var(--gold-text);font-weight:700}
+#requirements .panel h3{margin-top:14px}
+#requirements .panel h3:first-child{margin-top:0}
