@@ -457,7 +457,7 @@ p.label{font:600 .95rem/1 var(--label);letter-spacing:.28em;text-transform:upper
 /* seal + signature */
 .seal{display:block;flex:none;filter:drop-shadow(0 6px 14px rgba(98,33,53,.18))}
 .seal-arc{font:600 15px var(--label);letter-spacing:.32em;fill:var(--velvet)}
-.seal-ku{font:700 15px var(--display);fill:var(--velvet)}
+.seal-ku{font:700 11px var(--display);fill:var(--velvet)}
 html[lang=en] .seal-ku{font:600 13px var(--label);letter-spacing:.14em}
 .seal-sec{padding-block:clamp(36px,6vw,72px)}
 .seal-row{display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,80px);flex-wrap:wrap}
