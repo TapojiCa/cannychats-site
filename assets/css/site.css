@@ -655,3 +655,4 @@ html[dir=ltr] .cv-id{text-align:left}
 .req-list li::marker{color:var(--gold-text);font-weight:700}
 #requirements .panel h3{margin-top:14px}
 #requirements .panel h3:first-child{margin-top:0}
+.seal-arc2{font-size:12px;letter-spacing:.3em}
