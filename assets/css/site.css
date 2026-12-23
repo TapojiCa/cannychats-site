@@ -655,3 +655,24 @@ html[dir=ltr] .cv-id{text-align:left}
 .req-list li::marker{color:var(--gold-text);font-weight:700}
 #requirements .panel h3{margin-top:14px}
 #requirements .panel h3:first-child{margin-top:0}
+/* admin messages + student chat */
+.msg-grid{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:18px;align-items:start}
+@media (max-width:760px){.msg-grid{grid-template-columns:1fr}}
+.thread-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.thread{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;gap:2px;padding:10px 12px;border:1px solid #e5d8c3;border-radius:12px;background:#fff}
+.thread:focus-visible{outline:3px solid #B4964D}
+.thread.on{border-color:#622135;box-shadow:0 0 0 2px #62213522}
+.thread.unread b{color:#622135}
+.thread .snip{font-size:.9em;color:#444;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill-new{justify-self:start;background:#622135;color:#FBF7EE;font-size:.75em;padding:1px 8px;border-radius:99px}
+.thread-pane{background:#fff;border:1px solid #e5d8c3;border-radius:14px;padding:14px;min-height:240px}
+.bubbles{list-style:none;margin:10px 0;padding:0;display:flex;flex-direction:column;gap:8px;max-height:60vh;overflow:auto}
+.bubble{max-width:80%;padding:9px 13px;border-radius:16px;display:flex;flex-direction:column;gap:2px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6}
+.bubble.me{align-self:flex-end;background:#622135;color:#FBF7EE}.bubble.me .muted{color:#e9d7c2}
+.bubble.them{align-self:flex-start;background:#FBF7EE;border:1px solid #B4964D}
+[dir=rtl] .bubble.me{align-self:flex-start}[dir=rtl] .bubble.them{align-self:flex-end}
+.reply textarea,.chat-form textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #d8c9b0;border-radius:12px}
+.chat-link{position:relative}.chat-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#622135;margin-inline-start:6px;box-shadow:0 0 0 3px #f3dfe5}
+.chat-panel .bubbles{min-height:160px}.chat-panel .bubble small{opacity:.8;font-size:.78em}
+.chat-empty{border:1px dashed #B4964D;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:center}
+.chat-form{display:flex;flex-direction:column;gap:8px;margin-top:10px}
