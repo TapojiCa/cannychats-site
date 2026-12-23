@@ -676,3 +676,4 @@ html[dir=ltr] .cv-id{text-align:left}
 .chat-panel .bubbles{min-height:160px}.chat-panel .bubble small{opacity:.8;font-size:.78em}
 .chat-empty{border:1px dashed #B4964D;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:center}
 .chat-form{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.android-card{margin-top:28px}.android-card .btn{display:inline-block}

@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /dl/
 Allow: /
 
 Sitemap: https://cannychats.com/sitemap.xml
