@@ -677,3 +677,14 @@ html[dir=ltr] .cv-id{text-align:left}
 .chat-empty{border:1px dashed #B4964D;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;text-align:center}
 .chat-form{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .android-card{margin-top:28px}.android-card .btn{display:inline-block}
+/* apply page, 28 Dec 2026 */
+.apply-hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.apply-hero .ah-text{display:flex;flex-direction:column;gap:16px}
+.apply-hero .ah-course{font-weight:700;color:var(--gold,#9a7a3a);margin:0}
+.apply-hero .ah-trust{font-size:.95rem;color:var(--muted,#6b5b57);border-inline-start:3px solid var(--gold,#c9a45c);padding-inline-start:12px;margin:0}
+.apply-hero .ah-photo{margin:0}.apply-hero .ah-photo img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 14px 40px rgba(69,21,39,.18)}
+@media (max-width:800px){.apply-hero .wrap{grid-template-columns:1fr}.apply-hero .ah-photo{order:-1}}
+.for-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:800px){.for-grid{grid-template-columns:1fr}}
+.aq{margin:0;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--paper,#fff)}
+.aq blockquote{margin:0 0 10px;font-size:1.05rem;line-height:1.8}.aq figcaption{font-size:.85rem;color:var(--muted,#6b5b57)}
